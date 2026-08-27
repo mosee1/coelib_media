@@ -1,0 +1,6 @@
+[install]
+# Use exact versions from bun.lock once generated
+peer = true
+
+[install.cache]
+disable = false
